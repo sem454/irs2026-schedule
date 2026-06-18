@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>International Rescue Symposium 2026</title>
+<meta name="theme-color" content="#0b1f3a">
+<style>
+  :root{
+    --navy:#0b1f3a; --navy2:#112a4d; --gold:#c8a24a; --ink:#0d1726;
+    --card:#ffffff; --line:#e4e9f0; --muted:#5f6b7c; --bg:#eef1f6;
+    --meal:#2e7d5b; --social:#8e44ad; --capex:#c0392b; --expo:#b8860b;
+    --vendor:#1d6fb8; --plenary:#34495e; --award:#c8a24a; --admin:#7a8699;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.45}
+  header{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;
+    padding:28px 18px 20px;text-align:center}
+  header h1{margin:0;font-size:1.45rem;letter-spacing:.5px;font-weight:700}
+  header .sub{margin-top:6px;color:#cdd8e8;font-size:.95rem}
+  header .venue{margin-top:10px;color:var(--gold);font-size:.9rem;font-weight:600}
+  .wrap{max-width:780px;margin:0 auto;padding:0 14px 60px}
+  nav{position:sticky;top:0;z-index:20;background:var(--bg);
+    display:flex;gap:8px;overflow-x:auto;padding:12px 4px;
+    -webkit-overflow-scrolling:touch;scrollbar-width:none}
+  nav::-webkit-scrollbar{display:none}
+  nav button{flex:0 0 auto;border:1px solid var(--line);background:#fff;color:var(--ink);
+    border-radius:12px;padding:8px 13px;font-size:.82rem;font-weight:600;cursor:pointer;
+    min-width:64px;text-align:center;transition:.15s}
+  nav button .d{display:block;font-size:.72rem;color:var(--muted);font-weight:500}
+  nav button.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+  nav button.active .d{color:#cdd8e8}
+  .daytitle{margin:14px 4px 4px;font-size:1.15rem;font-weight:700}
+  .daytheme{margin:0 4px 14px;color:var(--gold);font-weight:600;font-size:.92rem}
+  .ev{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--admin);
+    border-radius:12px;padding:11px 13px;margin-bottom:9px;display:flex;gap:11px;align-items:flex-start}
+  .ev .ic{font-size:1.15rem;line-height:1.3;flex:0 0 auto}
+  .ev .body{flex:1;min-width:0}
+  .ev .t{font-size:.78rem;color:var(--muted);font-weight:600;letter-spacing:.2px}
+  .ev .ti{font-size:.95rem;font-weight:600;margin-top:2px;word-wrap:break-word}
+  .ev.meal{border-left-color:var(--meal)} .ev.social{border-left-color:var(--social)}
+  .ev.capex{border-left-color:var(--capex)} .ev.expo{border-left-color:var(--expo)}
+  .ev.vendor{border-left-color:var(--vendor)} .ev.plenary{border-left-color:var(--plenary)}
+  .ev.award{border-left-color:var(--award)} .ev.admin{border-left-color:var(--admin)}
+  .foot{text-align:center;color:var(--muted);font-size:.78rem;margin-top:24px;padding:0 10px}
+  .legend{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin:6px 4px 4px}
+  .legend span{font-size:.72rem;color:var(--muted);display:flex;align-items:center;gap:4px}
+  .legend i{width:10px;height:10px;border-radius:3px;display:inline-block}
+</style>
+</head>
+<body>
+<header>
+  <h1>International Rescue Symposium 2026</h1>
+  <div class="sub">12 &ndash; 17 July 2026 &middot; Honolulu, Hawaii</div>
+  <div class="venue">Waikiki Beach Marriott Resort &amp; Spa</div>
+</header>
+<div class="wrap">
+  <nav id="nav"></nav>
+  <div id="day"></div>
+  <div class="legend">
+    <span><i style="background:var(--plenary)"></i>Plenary</span>
+    <span><i style="background:var(--vendor)"></i>Partner Brief</span>
+    <span><i style="background:var(--capex)"></i>CAPEX/Events</span>
+    <span><i style="background:var(--expo)"></i>Trade Show</span>
+    <span><i style="background:var(--meal)"></i>Meals</span>
+    <span><i style="background:var(--social)"></i>Social</span>
+  </div>
+  <div class="foot">Schedule subject to change. Last updated 17 Jun 2026, 9:03 PM HST.</div>
+</div>
+<script>
+const DAYS = [{"date": "2026-07-12", "dow": "Sun", "md": "Jul 12", "theme": "Arrival & Setup", "events": [{"time": "3:00 PM \u2013 4:00 PM", "title": "Trade Show Booth Setup & Admin Processing (4x 6ft tables/side; 12-14 tables, SALON A/B/C)", "cat": "expo", "icon": "\ud83d\udee0"}, {"time": "4:00 PM \u2013 6:00 PM", "title": "Registration & Credential Pick-Up (wristbands; set team rooms, MILO 4/5 TBD)", "cat": "admin", "icon": "\ud83d\udccc"}, {"time": "6:00 PM \u2013 8:00 PM", "title": "Informal Welcome Mixer, SALON A/B/C (possible grass lawn; bartenders TBD)", "cat": "social", "icon": "\ud83c\udf89"}]}, {"date": "2026-07-13", "dow": "Mon", "md": "Jul 13", "theme": "Opening & Plenary", "events": [{"time": "7:30 AM \u2013 8:30 AM", "title": "Continental Breakfast & Networking, SALON A/B/C", "cat": "meal", "icon": "\ud83c\udf7d"}, {"time": "8:30 AM \u2013 9:15 AM", "title": "Command Welcome & Event Overview (attendance required)", "cat": "admin", "icon": "\ud83d\udccc"}, {"time": "9:25 AM \u2013 9:40 AM", "title": "Industry Partner Brief: One Response", "cat": "vendor", "icon": "\ud83c\udfa4"}, {"time": "9:50 AM \u2013 10:20 AM", "title": "Plenary Slot 1: TBD", "cat": "plenary", "icon": "\ud83d\udccb"}, {"time": "10:30 AM \u2013 11:00 AM", "title": "Plenary Slot 2: TBD", "cat": "plenary", "icon": "\ud83d\udccb"}, {"time": "11:10 AM \u2013 11:25 AM", "title": "Morning Break", "cat": "admin", "icon": "\ud83d\udccc"}, {"time": "11:25 AM \u2013 11:55 AM", "title": "Plenary Slot 3: TBD", "cat": "plenary", "icon": "\ud83d\udccb"}, {"time": "12:00 PM \u2013 1:00 PM", "title": "Working Lunch, On-site Bento Box (trade show booths open)", "cat": "meal", "icon": "\ud83c\udf7d"}, {"time": "1:10 PM \u2013 1:25 PM", "title": "Industry Partner Brief: Tribalco", "cat": "vendor", "icon": "\ud83c\udfa4"}, {"time": "1:35 PM \u2013 1:50 PM", "title": "Industry Partner Brief: The PEAK", "cat": "vendor", "icon": "\ud83c\udfa4"}, {"time": "2:00 PM \u2013 2:30 PM", "title": "Plenary Slot 4: TBD", "cat": "plenary", "icon": "\ud83d\udccb"}, {"time": "2:40 PM \u2013 2:55 PM", "title": "Afternoon Break", "cat": "admin", "icon": "\ud83d\udccc"}, {"time": "2:55 PM \u2013 3:25 PM", "title": "Plenary Slot 5: TBD", "cat": "plenary", "icon": "\ud83d\udccb"}, {"time": "3:35 PM \u2013 4:00 PM", "title": "Plenary Slot 6: TBD", "cat": "plenary", "icon": "\ud83d\udccb"}, {"time": "6:00 PM \u2013 8:00 PM", "title": "Sponsor & Partner Social, Mohala Garden (STC)", "cat": "social", "icon": "\ud83c\udf89"}]}, {"date": "2026-07-14", "dow": "Tue", "md": "Jul 14", "theme": "Plenary & BBQ", "events": [{"time": "7:30 AM \u2013 8:30 AM", "title": "Continental Breakfast & Networking, SALON C", "cat": "meal", "icon": "\ud83c\udf7d"}, {"time": "8:30 AM \u2013 8:45 AM", "title": "Industry Partner Brief: Trijicon / GAF", "cat": "vendor", "icon": "\ud83c\udfa4"}, {"time": "8:55 AM \u2013 9:25 AM", "title": "Plenary Slot 1: TBD", "cat": "plenary", "icon": "\ud83d\udccb"}, {"time": "9:35 AM \u2013 10:05 AM", "title": "Plenary Slot 2: TBD", "cat": "plenary", "icon": "\ud83d\udccb"}, {"time": "10:15 AM \u2013 10:30 AM", "title": "Morning Break", "cat": "admin", "icon": "\ud83d\udccc"}, {"time": "10:30 AM \u2013 11:00 AM", "title": "Plenary Slot 3: TBD", "cat": "plenary", "icon": "\ud83d\udccb"}, {"time": "11:10 AM \u2013 11:40 AM", "title": "Plenary Slot 4: TBD", "cat": "plenary", "icon": "\ud83d\udccb"}, {"time": "12:00 PM \u2013 1:00 PM", "title": "Working Lunch, On-site Bento Box (trade show booths open)", "cat": "meal", "icon": "\ud83c\udf7d"}, {"time": "1:10 PM \u2013 2:00 PM", "title": "Industry Demo: Tribalco (rooftop)", "cat": "expo", "icon": "\ud83d\udee0"}, {"time": "2:10 PM \u2013 2:40 PM", "title": "Plenary Slot 5: TBD", "cat": "plenary", "icon": "\ud83d\udccb"}, {"time": "2:50 PM \u2013 3:05 PM", "title": "Afternoon Break", "cat": "admin", "icon": "\ud83d\udccc"}, {"time": "3:05 PM \u2013 3:35 PM", "title": "Plenary Slot 6: TBD", "cat": "plenary", "icon": "\ud83d\udccb"}, {"time": "3:45 PM \u2013 4:00 PM", "title": "Plenary Slot 7: TBD", "cat": "plenary", "icon": "\ud83d\udccb"}, {"time": "5:00 PM \u2013 5:30 PM", "title": "IRS Partner Networking Event, Paina Terrace", "cat": "social", "icon": "\ud83c\udf89"}, {"time": "5:30 PM \u2013 7:00 PM", "title": "Hawaiian BBQ, Paina Terrace (bartenders; childcare TBD)", "cat": "meal", "icon": "\ud83c\udf7d"}]}, {"date": "2026-07-15", "dow": "Wed", "md": "Jul 15", "theme": "CAPEX at Waikiki Beach", "events": [{"time": "7:30 AM \u2013 8:00 AM", "title": "Walk to Waikiki Beach (across the street) & Stage", "cat": "capex", "icon": "\ud83e\ude82"}, {"time": "8:00 AM \u2013 1:00 PM", "title": "Capabilities Exercise (CAPEX): water insertion/extraction, helicopter rescue, RAMZ-B aerial parachute demo, rescue-jumper water ops; IP skills stations (pending park approval)", "cat": "capex", "icon": "\ud83e\ude82"}, {"time": "1:00 PM \u2013 2:00 PM", "title": "Lunch (on your own)", "cat": "meal", "icon": "\ud83c\udf7d"}, {"time": "2:00 PM \u2013 4:00 PM", "title": "Trade Show Day 1 / Open Floor", "cat": "expo", "icon": "\ud83d\udee0"}, {"time": "5:00 PM \u2013 6:30 PM", "title": "GAF Social, TBD / free time / suite", "cat": "social", "icon": "\ud83c\udf89"}]}, {"date": "2026-07-16", "dow": "Thu", "md": "Jul 16", "theme": "Plenary & Trade Show", "events": [{"time": "7:30 AM \u2013 8:30 AM", "title": "Continental Breakfast & Networking", "cat": "meal", "icon": "\ud83c\udf7d"}, {"time": "8:30 AM \u2013 8:45 AM", "title": "Industry Partner Brief: Somewear Labs (post-CAPEX)", "cat": "capex", "icon": "\ud83e\ude82"}, {"time": "8:55 AM \u2013 9:25 AM", "title": "Plenary Slot 1: TBD", "cat": "plenary", "icon": "\ud83d\udccb"}, {"time": "9:35 AM \u2013 10:05 AM", "title": "Plenary Slot 2: TBD", "cat": "plenary", "icon": "\ud83d\udccb"}, {"time": "10:15 AM \u2013 10:30 AM", "title": "Morning Break", "cat": "admin", "icon": "\ud83d\udccc"}, {"time": "10:30 AM \u2013 11:00 AM", "title": "Plenary Slot 3: TBD", "cat": "plenary", "icon": "\ud83d\udccb"}, {"time": "11:10 AM \u2013 11:40 AM", "title": "Plenary Slot 4: TBD", "cat": "plenary", "icon": "\ud83d\udccb"}, {"time": "12:00 PM \u2013 1:00 PM", "title": "Working Lunch, On-site (trade show booths open)", "cat": "meal", "icon": "\ud83c\udf7d"}, {"time": "1:00 PM \u2013 1:30 PM", "title": "Plenary Slot 5: TBD", "cat": "plenary", "icon": "\ud83d\udccb"}, {"time": "1:30 PM \u2013 2:00 PM", "title": "Plenary Slot 6: TBD", "cat": "plenary", "icon": "\ud83d\udccb"}, {"time": "2:00 PM \u2013 5:00 PM", "title": "Industry Trade Show Open (tasting event)", "cat": "meal", "icon": "\ud83c\udf7d"}, {"time": "6:00 PM \u2013 8:00 PM", "title": "Sponsor Hospitality Event, The PEAK / GAF (Liliuokalani Lawn, STC)", "cat": "social", "icon": "\ud83c\udf89"}]}, {"date": "2026-07-17", "dow": "Fri", "md": "Jul 17", "theme": "Monster Mash & Awards", "events": [{"time": "7:00 AM \u2013 8:00 AM", "title": "Monster Mash Briefings & Event Set-Up (sponsor welcome; partner skills-event set-up)", "cat": "capex", "icon": "\ud83e\ude82"}, {"time": "8:00 AM \u2013 1:00 PM", "title": "Monster Mash / Skills Events", "cat": "capex", "icon": "\ud83e\ude82"}, {"time": "1:00 PM \u2013 2:00 PM", "title": "Lunch (on your own)", "cat": "meal", "icon": "\ud83c\udf7d"}, {"time": "5:00 PM \u2013 6:00 PM", "title": "Social w/ Booths (appetizers; pay-as-you-go bar)", "cat": "meal", "icon": "\ud83c\udf7d"}, {"time": "6:00 PM \u2013 7:00 PM", "title": "Awards Ceremony (leadership)", "cat": "award", "icon": "\ud83c\udfc5"}, {"time": "7:45 PM \u2013 8:15 PM", "title": "Fireworks", "cat": "social", "icon": "\ud83c\udf89"}]}, {"date": "2026-07-18", "dow": "Sat", "md": "Jul 18", "theme": "Excursions", "events": [{"time": "All day", "title": "Evening: Free Time", "cat": "admin", "icon": "\ud83d\udccc"}, {"time": "9:00 AM \u2013 12:00 PM", "title": "Optional Team Excursions (hiking / swim, TBD)", "cat": "admin", "icon": "\ud83d\udccc"}, {"time": "12:00 PM \u2013 4:00 PM", "title": "Informal Sponsor Meetings", "cat": "admin", "icon": "\ud83d\udccc"}]}, {"date": "2026-07-19", "dow": "Sun", "md": "Jul 19", "theme": "Departures", "events": [{"time": "All day", "title": "All Day: Team & Sponsor Departures", "cat": "admin", "icon": "\ud83d\udccc"}, {"time": "All day", "title": "Morning: Hotel Check-Out", "cat": "admin", "icon": "\ud83d\udccc"}]}];
+const nav = document.getElementById('nav');
+const day = document.getElementById('day');
+let active = 0;
+DAYS.forEach((d,i)=>{
+  const b=document.createElement('button');
+  b.innerHTML = d.dow+'<span class="d">'+d.md.replace('Jul ','')+'</span>';
+  b.onclick=()=>{active=i;render()};
+  nav.appendChild(b);
+});
+function render(){
+  [...nav.children].forEach((b,i)=>b.classList.toggle('active',i===active));
+  const d=DAYS[active];
+  let h='<div class="daytitle">'+d.dow+', '+d.md+'</div>';
+  if(d.theme) h+='<div class="daytheme">'+d.theme+'</div>';
+  d.events.forEach(e=>{
+    h+='<div class="ev '+e.cat+'"><div class="ic">'+e.icon+'</div>'+
+       '<div class="body"><div class="t">'+e.time+'</div>'+
+       '<div class="ti">'+e.title.replace(/</g,'&lt;')+'</div></div></div>';
+  });
+  day.innerHTML=h;
+  nav.children[active].scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'});
+}
+render();
+</script>
+</body>
+</html>
